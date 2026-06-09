@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NorthSouth Coffee — Loyalty Rescue Plan</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f5f0eb;
+      color: #2c2c2c;
+      line-height: 1.6;
+    }
+    .hero {
+      background: linear-gradient(135deg, #6B4226 0%, #8B5E3C 50%, #6B4226 100%);
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 8px; letter-spacing: -0.5px; }
+    .hero .subtitle { font-size: 1.1rem; opacity: 0.85; margin-bottom: 20px; }
+    .hero .meta { font-size: 0.85rem; opacity: 0.7; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+    .section { margin-bottom: 48px; }
+    .section h2 {
+      font-size: 1.5rem;
+      color: #6B4226;
+      border-bottom: 2px solid #D4A574;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+    .section h3 { font-size: 1.1rem; color: #8B5E3C; margin: 20px 0 10px; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 16px 0; }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .card h4 { color: #6B4226; margin-bottom: 6px; font-size: 1rem; }
+    .card p { font-size: 0.9rem; color: #555; }
+    .card .handle { font-size: 0.8rem; color: #D4A574; font-weight: 600; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      margin: 16px 0;
+    }
+    th, td { padding: 12px 16px; text-align: left; font-size: 0.9rem; }
+    th { background: #6B4226; color: #fff; font-weight: 600; }
+    tr:nth-child(even) { background: #faf5ef; }
+    .tag {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    .tag-high { background: #fce4e4; color: #c0392b; }
+    .tag-med  { background: #fef3d9; color: #b8860b; }
+    .tag-low  { background: #e8f5e9; color: #2e7d32; }
+    .flow-diagram {
+      background: #fff;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      margin: 16px 0;
+      font-family: 'Courier New', monospace;
+      font-size: 0.85rem;
+      white-space: pre;
+      overflow-x: auto;
+      line-height: 1.8;
+      color: #333;
+    }
+    .flow-diagram .highlight { color: #6B4226; font-weight: bold; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    ul li { margin-bottom: 6px; font-size: 0.92rem; }
+    .metric-badge {
+      display: inline-block;
+      background: #6B4226;
+      color: #fff;
+      padding: 4px 12px;
+      border-radius: 16px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-right: 6px;
+    }
+    .footer {
+      text-align: center;
+      padding: 30px;
+      color: #888;
+      font-size: 0.85rem;
+      border-top: 1px solid #ddd;
+      margin-top: 20px;
+    }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.8rem; }
+      .card-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>NorthSouth Coffee</h1>
+  <div class="subtitle">Loyalty Programme Rescue &mdash; 5-Agent Sprint Delivery</div>
+  <div class="meta">120 locations &bull; 40% engagement drop &bull; 5-week implementation &bull; 09 June 2026</div>
+</div>
+
+<div class="container">
+
+  <!-- PROBLEM -->
+  <div class="section">
+    <h2>1. The Problem</h2>
+    <p style="font-size:1.05rem;margin-bottom:12px;">
+      NorthSouth Coffee's loyalty programme engagement has dropped <strong>40% in six months</strong>.
+      Customers sign up, claim their free first drink, and never return.
+    </p>
+    <table>
+      <tr><th>Metric</th><th>Current</th><th>Industry Avg</th><th>Top Quartile</th></tr>
+      <tr><td>2nd visit rate</td><td><strong>27%</strong></td><td>38%</td><td>52%</td></tr>
+      <tr><td>5th visit rate</td><td><strong>12%</strong></td><td>22%</td><td>35%</td></tr>
+      <tr><td>Avg scans before churn</td><td><strong>1.8</strong></td><td>4.2</td><td>7.1</td></tr>
+      <tr><td>Push notif opt-in</td><td><strong>41%</strong></td><td>58%</td><td>72%</td></tr>
+      <tr><td>Post-redemption retention</td><td><strong>33%</strong></td><td>51%</td><td>68%</td></tr>
+    </table>
+    <div style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,0.06);margin-top:16px;">
+      <h3>The Cliff</h3>
+      <div class="flow-diagram">
+<span class="highlight">Sign Up</span>
+  |
+  v
+<span class="highlight">First Scan</span>  &larr; 83% conversion (strong)
+  |
+  v
+<span class="highlight">Free Drink Claimed</span>
+  |
+  v
+<span class="highlight">COUNTER RESETS TO ZERO</span>  &lt;--- <strong>67% CHURN HERE</strong>
+  |
+  v
+<span class="highlight">Never Return</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEAM -->
+  <div class="section">
+    <h2>2. The Team</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h4>Nausica&auml; Ren</h4>
+        <div class="handle">@Nausicaa</div>
+        <p>Sprint Manager &amp; Coordinator. Decomposes, gates, and synthesizes the entire sprint.</p>
+      </div>
+      <div class="card">
+        <h4>Ponyo Aoko</h4>
+        <div class="handle">@Ponyo</div>
+        <p>UX &amp; Interface Architect. Designs screens for sub-3-second till operation.</p>
+      </div>
+      <div class="card">
+        <h4>Totoro Meade</h4>
+        <div class="handle">@Totoro</div>
+        <p>Consumer Insights Analyst. Diagnoses cohort churn and validates outcomes.</p>
+      </div>
+      <div class="card">
+        <h4>Calcifer Ember</h4>
+        <div class="handle">@Calcifer</div>
+        <p>Software Engineer. Builds offline-first architecture with race-condition-proof stamp engine.</p>
+      </div>
+      <div class="card">
+        <h4>Heron Grey</h4>
+        <div class="handle">@Heron</div>
+        <p>Brand Copywriter. Crafts notifications and in-app copy for 3-second attention windows.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ROOT CAUSES -->
+  <div class="section">
+    <h2>3. Root Causes</h2>
+    <table>
+      <tr><th>#</th><th>Cause</th><th>Impact</th><th>Priority</th></tr>
+      <tr>
+        <td>1</td>
+        <td><strong>No registration bonus</strong> &mdash; card starts empty</td>
+        <td>No perceived progress after signup</td>
+        <td><span class="tag tag-high">High</span></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td><strong>Buy 9, get 1 free</strong> &mdash; first reward too far</td>
+        <td>Long commitment for first payoff</td>
+        <td><span class="tag tag-high">High</span></td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td><strong>Counter reset to zero</strong> after redemption</td>
+        <td>67% churn post-first-drink</td>
+        <td><span class="tag tag-high">High</span></td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td><strong>No expiration</strong> &mdash; no urgency to return</td>
+        <td>"I will come back someday" becomes never</td>
+        <td><span class="tag tag-med">Medium</span></td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td><strong>Generic push notifications</strong> &mdash; not behavior-triggered</td>
+        <td>Same message for daily vs lapsed users</td>
+        <td><span class="tag tag-med">Medium</span></td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- SOLUTION -->
+  <div class="section">
+    <h2>4. The Fix</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h4>2 Bonus Stamps on Signup</h4>
+        <p>Card starts 2/5 filled. Instant progress. Config change, zero engineering.</p>
+      </div>
+      <div class="card">
+        <h4>First Reward at 5 Stamps</h4>
+        <p>Reduced from 9. Faster gratification, lower commitment barrier.</p>
+      </div>
+      <div class="card">
+        <h4>Bonus Stamp on Redemption</h4>
+        <p>Counter resets to 1/5, not 0/5. Post-redemption cliff removed.</p>
+      </div>
+      <div class="card">
+        <h4>14-Day Stamp Expiry</h4>
+        <p>Creates urgency. Warning at T-7 and T-3 days via push notification.</p>
+      </div>
+      <div class="card">
+        <h4>Behavior-Triggered Notifications</h4>
+        <p>11 notification types based on user state. Different messages for day 7, 14, 21 lapses.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- USER FLOW -->
+  <div class="section">
+    <h2>5. User Flow</h2>
+    <div class="flow-diagram">
+<span class="highlight">NEW USER</span>
+  |
+  |  (1) Sign up &rarr; 2 bonus stamps auto-added
+  |  (2) Home screen shows 2/5 progress bar
+  v
+<span class="highlight">VISIT 1</span>  &rarr; Scan at till &rarr; 3/5 &rarr; Push: "+1 stamp! 2 more to go"
+  |
+  v
+<span class="highlight">VISIT 2</span>  &rarr; Scan at till &rarr; 4/5 &rarr; Push: "1 stamp away from a free coffee!"
+  |
+  v
+<span class="highlight">VISIT 3</span>  &rarr; Scan at till &rarr; 5/5 &rarr; Push: "Your free coffee is ready!"
+  |
+  v
+<span class="highlight">REDEEM</span>  &rarr; Celebration screen &rarr; Bonus stamp awarded &rarr; 1/5
+  |                  |
+  |                  +&rarr; Push (T+24h): "You are 1/5 toward your next free coffee"
+  v
+<span class="highlight">VISIT 4+</span>  &rarr; Habit loop continues
+  |
+  |  <span class="highlight">LAPSE PATH:</span>
+  |  Day 7  &rarr; "Your stamps are waiting. Visit this week."
+  |  Day 14 &rarr; "Your stamps expire in 3 days."
+  |  Day 21 &rarr; "We miss you. Double stamps this week."
+  v
+<span class="highlight">RETURN OR EXPIRE</span>  &rarr; Expired? "Start fresh with 2 bonus stamps."
+    </div>
+  </div>
+
+  <!-- DELIVERABLES -->
+  <div class="section">
+    <h2>6. Deliverables</h2>
+    <table>
+      <tr><th>Phase</th><th>Week</th><th>Deliverable</th><th>Owner</th></tr>
+      <tr><td>A &mdash; Backend</td><td>1-2</td><td>Loyalty DB schema, Rewards Engine API (/scan, /status, /redeem), expiration scheduler, POS integration</td><td>Calcifer</td></tr>
+      <tr><td>B &mdash; Mobile</td><td>2-4</td><td>Offline QR tokens, Screen A (dynamic home header), Screen B (stamp card), Screen C (celebration), in-app copy</td><td>Ponyo + Calcifer + Heron</td></tr>
+      <tr><td>C &mdash; Engagement</td><td>4-5</td><td>Welcome bonus activation, 11 push notification triggers, store materials, A/B test variants</td><td>Calcifer + Heron + Totoro</td></tr>
+    </table>
+  </div>
+
+  <!-- FILE INDEX -->
+  <div class="section">
+    <h2>7. Repository Structure</h2>
+    <div style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,0.06);font-family:'Courier New',monospace;font-size:0.85rem;line-height:1.9;">
+northsouth-coffee-loyalty/
+  index.html                    &larr; You are here
+  agents/
+    nausicaa_manager.md         &larr; Sprint Manager persona
+    ponyo_designer.md           &larr; UX Architect persona
+    totoro_analyst.md           &larr; Consumer Analyst persona
+    calcifer_developer.md       &larr; Software Engineer persona
+    heron_copywriter.md         &larr; Brand Copywriter persona
+  sprint_output/
+    01_totoro_diagnostic.md     &larr; Cohort churn analysis
+    02_ponyo_design.md          &larr; Screen specs and interaction flows
+    03_calcifer_engineering.md  &larr; API contracts, DB schema, deployment
+    03_heron_copy.md            &larr; Notification strategy and copy drafts
+    04_nausicaa_sprint_delivery.md  &larr; Synthesis, timeline, risks, costs
+    </div>
+  </div>
+
+  <!-- SUCCESS METRICS -->
+  <div class="section">
+    <h2>8. Success Metrics</h2>
+    <table>
+      <tr><th>Metric</th><th>Current</th><th>Week 8 Target</th></tr>
+      <tr><td>2nd visit rate</td><td>27%</td><td><strong>&gt; 40%</strong></td></tr>
+      <tr><td>5th visit rate</td><td>12%</td><td><strong>&gt; 22%</strong></td></tr>
+      <tr><td>Avg scans before churn</td><td>1.8</td><td><strong>&gt; 4.0</strong></td></tr>
+      <tr><td>Post-redemption retention</td><td>33%</td><td><strong>&gt; 55%</strong></td></tr>
+      <tr><td>Push notification opt-in</td><td>41%</td><td><strong>&gt; 60%</strong></td></tr>
+      <tr><td>Notification tap-through</td><td>~3%</td><td><strong>&gt; 8%</strong></td></tr>
+    </table>
+  </div>
+
+  <!-- RISKS -->
+  <div class="section">
+    <h2>9. Key Risks</h2>
+    <table>
+      <tr><th>Risk</th><th>Likelihood</th><th>Mitigation</th></tr>
+      <tr><td>POS integration delays (legacy hardware)</td><td><span class="tag tag-med">Medium</span></td><td>Start POS audit week 1. Identify offline-capable terminals.</td></tr>
+      <tr><td>Customer confusion on new stamp rules</td><td><span class="tag tag-med">Medium</span></td><td>In-app explainer + store staff training + till topper signage.</td></tr>
+      <tr><td>Server overload at peak (50 scans/sec)</td><td><span class="tag tag-low">Low</span></td><td>Load test week 1. Auto-scale Kubernetes pods.</td></tr>
+      <tr><td>Expiration causes negative sentiment</td><td><span class="tag tag-med">Medium</span></td><td>7-day and 3-day warnings. Bonus stamps on restart for expired users.</td></tr>
+    </table>
+  </div>
+
+  <!-- COST -->
+  <div class="section">
+    <h2>10. Estimated Cost</h2>
+    <table>
+      <tr><th>Component</th><th>Hours</th></tr>
+      <tr><td>Backend engineering (2 weeks)</td><td>40</td></tr>
+      <tr><td>Mobile engineering (3 weeks)</td><td>60</td></tr>
+      <tr><td>UX design</td><td>20</td></tr>
+      <tr><td>Copywriting</td><td>10</td></tr>
+      <tr><td>POS integration testing</td><td>16</td></tr>
+      <tr><td>Load testing</td><td>8</td></tr>
+      <tr><th style="background:#8B5E3C;">Total</th><th style="background:#8B5E3C;">154 hours (~4 weeks FTE)</th></tr>
+    </table>
+  </div>
+
+</div>
+
+<div class="footer">
+  NorthSouth Coffee Loyalty Rescue &bull; Delivered by Nausica&auml;, Ponyo, Totoro, Calcifer &amp; Heron &bull; 09 June 2026
+</div>
+
+</body>
+</html>
